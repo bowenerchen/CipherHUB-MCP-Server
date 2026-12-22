@@ -3,7 +3,7 @@
   "name": "io.github.bowenerchen/cipherhub",
   "title": "CipherHUB Cryptography Toolkit",
   "description": "55-tool cryptography MCP server: hashing, encryption, signatures, PQC, X.509, CMS and COSE.",
-  "version": "1.16.4",
+  "version": "1.16.7",
   "websiteUrl": "https://tools.cipherhub.cloud",
   "icons": [
     {
